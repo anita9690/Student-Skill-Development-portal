@@ -5,4 +5,4 @@ Student Skill Development Portal is a web-based application
 - Student Registation
 - Student Login
 - Skill Development
-- Course Information
+  
